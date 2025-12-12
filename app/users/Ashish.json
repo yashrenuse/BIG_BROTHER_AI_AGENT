@@ -1,0 +1,18 @@
+{
+  "username": "Ashish",
+  "chat_id": 1269709699,
+  "mode": "Skilled",
+  "plan": "free",
+  "preferences": [
+    "machine learning",
+    "ai",
+    "big data analytics",
+    "python"
+  ],
+  "wallet": 0,
+  "affiliate": {
+    "code": "Ashish",
+    "joined_users": [],
+    "pro_referrals": 0
+  }
+}

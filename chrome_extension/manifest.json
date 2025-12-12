@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "Big Brother Job Finder",
+    "version": "1.0",
+    "description": "Find and collect gigs directly from job sites!",
+    "permissions": ["activeTab", "scripting"],
+    "action": { "default_popup": "popup.html" },
+    "content_scripts": [
+      {
+        "matches": ["https://*/*", "http://*/*"],
+        "js": ["content.js"]
+      }
+    ]
+  }
+  
